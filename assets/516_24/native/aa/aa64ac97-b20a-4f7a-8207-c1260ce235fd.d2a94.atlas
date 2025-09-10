@@ -1,0 +1,62 @@
+
+mumare.png
+size: 275,265
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jsj1
+  rotate: true
+  xy: 12, 229
+  size: 26, 210
+  orig: 27, 211
+  offset: 0, 1
+  index: -1
+jsj2
+  rotate: true
+  xy: 12, 10
+  size: 95, 142
+  orig: 95, 142
+  offset: 0, 0
+  index: -1
+jsj3
+  rotate: true
+  xy: 234, 198
+  size: 57, 29
+  orig: 57, 30
+  offset: 0, 0
+  index: -1
+shen
+  rotate: true
+  xy: 12, 115
+  size: 104, 182
+  orig: 104, 182
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: false
+  xy: 206, 99
+  size: 54, 33
+  orig: 54, 33
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: true
+  xy: 230, 40
+  size: 49, 31
+  orig: 50, 31
+  offset: 0, 0
+  index: -1
+tui1
+  rotate: true
+  xy: 206, 142
+  size: 46, 55
+  orig: 46, 55
+  offset: 0, 0
+  index: -1
+tui2
+  rotate: true
+  xy: 166, 39
+  size: 50, 52
+  orig: 50, 52
+  offset: 0, 0
+  index: -1

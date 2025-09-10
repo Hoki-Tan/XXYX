@@ -1,0 +1,13 @@
+
+yanchen.png
+size: 46,40
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yc
+  rotate: false
+  xy: 12, 10
+  size: 22, 20
+  orig: 22, 21
+  offset: 0, 0
+  index: -1

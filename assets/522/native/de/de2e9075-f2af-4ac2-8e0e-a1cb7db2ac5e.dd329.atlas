@@ -1,0 +1,69 @@
+
+zbdh.png
+size: 327,124
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+damuzhi
+  rotate: false
+  xy: 275, 44
+  size: 50, 78
+  orig: 52, 80
+  offset: 1, 1
+  index: -1
+di
+  rotate: false
+  xy: 2, 3
+  size: 137, 119
+  orig: 139, 121
+  offset: 1, 1
+  index: -1
+ren
+  rotate: true
+  xy: 141, 18
+  size: 104, 132
+  orig: 104, 132
+  offset: 0, 0
+  index: -1
+ren-y
+  rotate: false
+  xy: 141, 2
+  size: 87, 14
+  orig: 89, 16
+  offset: 1, 1
+  index: -1
+tx1
+  rotate: true
+  xy: 246, 8
+  size: 8, 12
+  orig: 10, 14
+  offset: 1, 1
+  index: -1
+tx2
+  rotate: false
+  xy: 275, 24
+  size: 18, 18
+  orig: 20, 20
+  offset: 1, 1
+  index: -1
+tx3
+  rotate: false
+  xy: 230, 5
+  size: 14, 11
+  orig: 16, 13
+  offset: 1, 1
+  index: -1
+x1
+  rotate: false
+  xy: 307, 32
+  size: 8, 10
+  orig: 10, 12
+  offset: 1, 1
+  index: -1
+x2
+  rotate: false
+  xy: 295, 30
+  size: 10, 12
+  orig: 12, 14
+  offset: 1, 1
+  index: -1

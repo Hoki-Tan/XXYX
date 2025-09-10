@@ -1,0 +1,132 @@
+
+tufu.png
+size: 633,1057
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+diaodai1
+  rotate: true
+  xy: 409, 652
+  size: 73, 205
+  orig: 73, 205
+  offset: 0, 0
+  index: -1
+diaodai2
+  rotate: false
+  xy: 336, 215
+  size: 42, 145
+  orig: 42, 145
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 2, 382
+  size: 323, 364
+  orig: 323, 364
+  offset: 0, 0
+  index: -1
+shou1_1
+  rotate: true
+  xy: 368, 477
+  size: 173, 256
+  orig: 173, 256
+  offset: 0, 0
+  index: -1
+shou1_2
+  rotate: true
+  xy: 416, 18
+  size: 94, 90
+  orig: 94, 90
+  offset: 0, 0
+  index: -1
+shou1_3
+  rotate: false
+  xy: 2, 130
+  size: 101, 230
+  orig: 108, 230
+  offset: 2, 0
+  index: -1
+shou2_1
+  rotate: true
+  xy: 554, 188
+  size: 85, 71
+  orig: 85, 71
+  offset: 0, 0
+  index: -1
+shou2_2
+  rotate: false
+  xy: 105, 2
+  size: 189, 199
+  orig: 189, 199
+  offset: 0, 0
+  index: -1
+shou2_3
+  rotate: true
+  xy: 554, 275
+  size: 85, 76
+  orig: 85, 76
+  offset: 0, 0
+  index: -1
+shou2_4
+  rotate: true
+  xy: 368, 362
+  size: 113, 234
+  orig: 113, 234
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 105, 203
+  size: 177, 229
+  orig: 177, 229
+  offset: 0, 0
+  index: -1
+tui1_1
+  rotate: false
+  xy: 409, 856
+  size: 222, 199
+  orig: 222, 199
+  offset: 0, 0
+  index: -1
+tui1_2
+  rotate: true
+  xy: 409, 727
+  size: 127, 219
+  orig: 127, 219
+  offset: 0, 0
+  index: -1
+tui1_3
+  rotate: false
+  xy: 416, 114
+  size: 133, 109
+  orig: 133, 109
+  offset: 0, 0
+  index: -1
+tui2_1
+  rotate: true
+  xy: 380, 225
+  size: 135, 172
+  orig: 135, 172
+  offset: 0, 0
+  index: -1
+tui2_2
+  rotate: false
+  xy: 296, 18
+  size: 118, 183
+  orig: 118, 183
+  offset: 0, 0
+  index: -1
+tui2_3
+  rotate: true
+  xy: 2, 5
+  size: 123, 101
+  orig: 123, 101
+  offset: 0, 0
+  index: -1
+weibu
+  rotate: true
+  xy: 2, 707
+  size: 348, 405
+  orig: 348, 405
+  offset: 0, 0
+  index: -1

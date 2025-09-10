@@ -1,0 +1,55 @@
+
+xiaobing.png
+size: 76,440
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jian
+  rotate: true
+  xy: 12, 10
+  size: 109, 41
+  orig: 111, 43
+  offset: 1, 1
+  index: -1
+shen
+  rotate: false
+  xy: 12, 129
+  size: 49, 68
+  orig: 49, 68
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 12, 207
+  size: 51, 53
+  orig: 53, 55
+  offset: 1, 1
+  index: -1
+youshou
+  rotate: true
+  xy: 12, 358
+  size: 32, 41
+  orig: 32, 41
+  offset: 0, 0
+  index: -1
+youtui
+  rotate: true
+  xy: 12, 270
+  size: 36, 47
+  orig: 36, 47
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: true
+  xy: 12, 400
+  size: 30, 48
+  orig: 30, 48
+  offset: 0, 0
+  index: -1
+zuotui
+  rotate: true
+  xy: 12, 316
+  size: 32, 52
+  orig: 32, 52
+  offset: 0, 0
+  index: -1

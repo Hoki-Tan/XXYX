@@ -1,0 +1,62 @@
+
+tongren-shou.png
+size: 145,154
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dai
+  rotate: false
+  xy: 107, 61
+  size: 26, 33
+  orig: 26, 33
+  offset: 0, 0
+  index: -1
+gunzi
+  rotate: true
+  xy: 51, 50
+  size: 38, 44
+  orig: 38, 44
+  offset: 0, 0
+  index: -1
+shen
+  rotate: false
+  xy: 103, 104
+  size: 28, 40
+  orig: 28, 40
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 51, 98
+  size: 40, 46
+  orig: 40, 46
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: false
+  xy: 107, 10
+  size: 21, 41
+  orig: 21, 41
+  offset: 0, 0
+  index: -1
+youtui
+  rotate: false
+  xy: 12, 14
+  size: 20, 60
+  orig: 20, 60
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: true
+  xy: 44, 20
+  size: 20, 48
+  orig: 20, 48
+  offset: 0, 0
+  index: -1
+zuotui
+  rotate: false
+  xy: 12, 84
+  size: 27, 60
+  orig: 27, 60
+  offset: 0, 0
+  index: -1

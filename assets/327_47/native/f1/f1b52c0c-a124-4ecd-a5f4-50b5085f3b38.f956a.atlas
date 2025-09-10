@@ -1,0 +1,27 @@
+
+bazong.png
+size: 726,221
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dabi
+  rotate: true
+  xy: 585, 136
+  size: 75, 94
+  orig: 75, 94
+  offset: 0, 0
+  index: -1
+shen
+  rotate: true
+  xy: 12, 10
+  size: 201, 561
+  orig: 201, 561
+  offset: 0, 0
+  index: -1
+xiaobi
+  rotate: true
+  xy: 585, 74
+  size: 52, 129
+  orig: 52, 129
+  offset: 0, 0
+  index: -1

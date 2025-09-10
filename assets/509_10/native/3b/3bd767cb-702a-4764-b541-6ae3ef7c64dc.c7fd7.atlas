@@ -1,0 +1,111 @@
+
+laotou.png
+size: 1262,289
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shenti
+  rotate: false
+  xy: 502, 27
+  size: 190, 260
+  orig: 190, 260
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 1114, 16
+  size: 81, 93
+  orig: 83, 95
+  offset: 1, 1
+  index: -1
+yshoubi1
+  rotate: false
+  xy: 694, 2
+  size: 59, 98
+  orig: 62, 100
+  offset: 1, 1
+  index: -1
+yshoubi2
+  rotate: false
+  xy: 956, 2
+  size: 85, 117
+  orig: 87, 119
+  offset: 1, 1
+  index: -1
+yshoubi3
+  rotate: true
+  xy: 755, 3
+  size: 97, 136
+  orig: 99, 138
+  offset: 1, 1
+  index: -1
+yshoubi4
+  rotate: true
+  xy: 1114, 111
+  size: 97, 136
+  orig: 97, 136
+  offset: 0, 0
+  index: -1
+ytui1
+  rotate: false
+  xy: 782, 109
+  size: 77, 178
+  orig: 77, 178
+  offset: 0, 0
+  index: -1
+ytui2
+  rotate: false
+  xy: 694, 102
+  size: 86, 185
+  orig: 86, 185
+  offset: 0, 0
+  index: -1
+zsgoubi1
+  rotate: false
+  xy: 893, 9
+  size: 61, 102
+  orig: 65, 105
+  offset: 1, 2
+  index: -1
+zshoubi2
+  rotate: false
+  xy: 1043, 18
+  size: 69, 117
+  orig: 71, 119
+  offset: 1, 1
+  index: -1
+zshoubi3
+  rotate: true
+  xy: 1110, 210
+  size: 77, 150
+  orig: 77, 150
+  offset: 0, 0
+  index: -1
+zshoubi4
+  rotate: false
+  xy: 1029, 137
+  size: 79, 150
+  orig: 79, 150
+  offset: 0, 0
+  index: -1
+ztui1
+  rotate: false
+  xy: 948, 121
+  size: 79, 166
+  orig: 79, 166
+  offset: 0, 0
+  index: -1
+ztui2
+  rotate: false
+  xy: 861, 113
+  size: 85, 174
+  orig: 88, 174
+  offset: 3, 0
+  index: -1
+zzlyy
+  rotate: true
+  xy: 2, 5
+  size: 282, 498
+  orig: 282, 498
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,34 @@
+
+5.png
+size: 1084,371
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+5
+  rotate: false
+  xy: 186, 36
+  size: 618, 325
+  orig: 618, 325
+  offset: 0, 0
+  index: -1
+dimian-kafei
+  rotate: false
+  xy: 816, 10
+  size: 124, 98
+  orig: 124, 98
+  offset: 0, 0
+  index: -1
+nanren
+  rotate: true
+  xy: 816, 118
+  size: 243, 256
+  orig: 243, 256
+  offset: 0, 0
+  index: -1
+nvren
+  rotate: false
+  xy: 12, 25
+  size: 162, 336
+  orig: 162, 336
+  offset: 0, 0
+  index: -1

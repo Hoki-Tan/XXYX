@@ -1,0 +1,69 @@
+
+yongzheng.png
+size: 178,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bianzi
+  rotate: true
+  xy: 105, 74
+  size: 24, 55
+  orig: 24, 56
+  offset: 0, 0
+  index: -1
+jian
+  rotate: false
+  xy: 12, 113
+  size: 86, 21
+  orig: 86, 21
+  offset: 0, 0
+  index: -1
+shen
+  rotate: false
+  xy: 12, 10
+  size: 32, 39
+  orig: 32, 39
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 12, 59
+  size: 43, 44
+  orig: 43, 44
+  offset: 0, 0
+  index: -1
+tun
+  rotate: true
+  xy: 56, 10
+  size: 29, 30
+  orig: 29, 30
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: true
+  xy: 98, 15
+  size: 21, 50
+  orig: 21, 50
+  offset: 0, 0
+  index: -1
+youtui
+  rotate: false
+  xy: 67, 49
+  size: 26, 54
+  orig: 26, 54
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: true
+  xy: 105, 46
+  size: 18, 51
+  orig: 18, 51
+  offset: 0, 0
+  index: -1
+zuotui
+  rotate: true
+  xy: 110, 108
+  size: 26, 56
+  orig: 26, 56
+  offset: 0, 0
+  index: -1

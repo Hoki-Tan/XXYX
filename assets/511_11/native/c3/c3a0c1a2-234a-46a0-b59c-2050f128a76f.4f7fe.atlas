@@ -1,0 +1,62 @@
+
+laonain.png
+size: 538,1059
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+datui
+  rotate: true
+  xy: 232, 10
+  size: 245, 136
+  orig: 247, 138
+  offset: 1, 1
+  index: -1
+shen
+  rotate: false
+  xy: 12, 852
+  size: 514, 197
+  orig: 514, 237
+  offset: 0, 3
+  index: -1
+shou1
+  rotate: false
+  xy: 297, 265
+  size: 195, 322
+  orig: 197, 326
+  offset: 1, 2
+  index: -1
+shou2
+  rotate: true
+  xy: 12, 601
+  size: 241, 309
+  orig: 243, 311
+  offset: 1, 1
+  index: -1
+tou
+  rotate: true
+  xy: 12, 24
+  size: 303, 208
+  orig: 303, 208
+  offset: 0, 0
+  index: -1
+tun
+  rotate: true
+  xy: 380, 98
+  size: 157, 146
+  orig: 160, 148
+  offset: 1, 1
+  index: -1
+xiaotui
+  rotate: true
+  xy: 333, 597
+  size: 245, 181
+  orig: 263, 183
+  offset: 1, 1
+  index: -1
+图层 18 拷贝
+  rotate: true
+  xy: 12, 337
+  size: 254, 273
+  orig: 263, 275
+  offset: 1, 1
+  index: -1

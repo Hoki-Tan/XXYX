@@ -1,0 +1,48 @@
+
+tongren-sp.png
+size: 159,201
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shen
+  rotate: true
+  xy: 12, 120
+  size: 71, 78
+  orig: 72, 78
+  offset: 1, 0
+  index: -1
+tou
+  rotate: true
+  xy: 76, 10
+  size: 40, 50
+  orig: 40, 50
+  offset: 0, 0
+  index: -1
+youjiao
+  rotate: true
+  xy: 86, 60
+  size: 42, 55
+  orig: 42, 55
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: false
+  xy: 102, 112
+  size: 45, 79
+  orig: 45, 79
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: true
+  xy: 12, 13
+  size: 39, 52
+  orig: 40, 52
+  offset: 1, 0
+  index: -1
+zuoshou
+  rotate: true
+  xy: 12, 62
+  size: 48, 62
+  orig: 48, 62
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,62 @@
+
+shayuren.png
+size: 1457,217
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hshou1
+  rotate: true
+  xy: 1018, 2
+  size: 79, 209
+  orig: 79, 209
+  offset: 0, 0
+  index: -1
+hshou2
+  rotate: true
+  xy: 1229, 2
+  size: 79, 209
+  orig: 79, 209
+  offset: 0, 0
+  index: -1
+qshou1
+  rotate: true
+  xy: 1122, 150
+  size: 65, 247
+  orig: 65, 247
+  offset: 0, 0
+  index: -1
+qshou2
+  rotate: true
+  xy: 1122, 83
+  size: 65, 247
+  orig: 65, 247
+  offset: 0, 0
+  index: -1
+shenti1
+  rotate: false
+  xy: 2, 9
+  size: 506, 206
+  orig: 506, 206
+  offset: 0, 0
+  index: -1
+shenti2
+  rotate: false
+  xy: 510, 9
+  size: 506, 206
+  orig: 506, 206
+  offset: 0, 0
+  index: -1
+tou1
+  rotate: true
+  xy: 1018, 131
+  size: 84, 102
+  orig: 87, 107
+  offset: 1, 4
+  index: -1
+tou2
+  rotate: false
+  xy: 1371, 113
+  size: 84, 102
+  orig: 87, 107
+  offset: 1, 4
+  index: -1

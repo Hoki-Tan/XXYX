@@ -1,0 +1,125 @@
+
+gou.png
+size: 406,94
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+houtui1_1_1
+  rotate: true
+  xy: 325, 47
+  size: 45, 42
+  orig: 45, 42
+  offset: 0, 0
+  index: -1
+houtui1_1_2
+  rotate: false
+  xy: 383, 34
+  size: 21, 22
+  orig: 21, 22
+  offset: 0, 0
+  index: -1
+houtui1_1_3
+  rotate: false
+  xy: 166, 3
+  size: 29, 12
+  orig: 29, 12
+  offset: 0, 0
+  index: -1
+houtui1_2_1
+  rotate: true
+  xy: 251, 2
+  size: 41, 37
+  orig: 41, 37
+  offset: 0, 0
+  index: -1
+houtui1_2_2
+  rotate: true
+  xy: 383, 14
+  size: 18, 17
+  orig: 18, 17
+  offset: 0, 0
+  index: -1
+houtui1_2_3
+  rotate: false
+  xy: 197, 4
+  size: 26, 11
+  orig: 26, 11
+  offset: 0, 0
+  index: -1
+qiantui1_1_1
+  rotate: false
+  xy: 250, 45
+  size: 39, 47
+  orig: 39, 47
+  offset: 0, 0
+  index: -1
+qiantui1_1_2
+  rotate: false
+  xy: 228, 7
+  size: 21, 26
+  orig: 21, 26
+  offset: 0, 0
+  index: -1
+qiantui1_1_3
+  rotate: true
+  xy: 369, 58
+  size: 34, 17
+  orig: 34, 17
+  offset: 0, 0
+  index: -1
+qiantui1_2_1
+  rotate: true
+  xy: 337, 8
+  size: 37, 44
+  orig: 37, 44
+  offset: 0, 0
+  index: -1
+qiantui1_2_2
+  rotate: false
+  xy: 210, 17
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+qiantui1_2_3
+  rotate: false
+  xy: 133, 2
+  size: 31, 13
+  orig: 31, 13
+  offset: 0, 0
+  index: -1
+shange1
+  rotate: true
+  xy: 210, 35
+  size: 57, 38
+  orig: 57, 38
+  offset: 0, 0
+  index: -1
+shen1
+  rotate: false
+  xy: 2, 11
+  size: 129, 81
+  orig: 129, 81
+  offset: 0, 0
+  index: -1
+tou1
+  rotate: false
+  xy: 133, 17
+  size: 75, 75
+  orig: 78, 75
+  offset: 0, 0
+  index: -1
+weiba1
+  rotate: true
+  xy: 290, 5
+  size: 38, 45
+  orig: 38, 45
+  offset: 0, 0
+  index: -1
+xiae1
+  rotate: true
+  xy: 291, 46
+  size: 46, 32
+  orig: 46, 32
+  offset: 0, 0
+  index: -1

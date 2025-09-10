@@ -1,0 +1,55 @@
+
+yinxiang.png
+size: 888,605
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ren
+  rotate: false
+  xy: 793, 471
+  size: 93, 132
+  orig: 93, 132
+  offset: 0, 0
+  index: -1
+yingxiang
+  rotate: false
+  xy: 648, 357
+  size: 143, 246
+  orig: 143, 246
+  offset: 0, 0
+  index: -1
+yl1
+  rotate: false
+  xy: 314, 16
+  size: 285, 273
+  orig: 290, 278
+  offset: 2, 3
+  index: -1
+yl2
+  rotate: false
+  xy: 2, 297
+  size: 337, 306
+  orig: 342, 311
+  offset: 2, 2
+  index: -1
+yl3
+  rotate: true
+  xy: 601, 17
+  size: 272, 280
+  orig: 275, 284
+  offset: 2, 2
+  index: -1
+yl4
+  rotate: true
+  xy: 341, 291
+  size: 312, 305
+  orig: 315, 309
+  offset: 1, 2
+  index: -1
+yl5
+  rotate: false
+  xy: 2, 2
+  size: 310, 293
+  orig: 314, 299
+  offset: 2, 4
+  index: -1

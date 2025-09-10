@@ -1,0 +1,69 @@
+
+gongzhu.png
+size: 332, 166
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+jiao
+  rotate: false
+  xy: 2, 2
+  size: 38, 16
+  orig: 40, 16
+  offset: 1, 0
+  index: -1
+shen
+  rotate: false
+  xy: 212, 58
+  size: 23, 106
+  orig: 23, 106
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 2, 20
+  size: 136, 144
+  orig: 136, 144
+  offset: 0, 0
+  index: -1
+youbi
+  rotate: false
+  xy: 237, 89
+  size: 93, 75
+  orig: 93, 75
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: true
+  xy: 180, 9
+  size: 25, 38
+  orig: 25, 38
+  offset: 0, 0
+  index: -1
+youtui
+  rotate: false
+  xy: 186, 40
+  size: 24, 124
+  orig: 24, 124
+  offset: 0, 0
+  index: -1
+zuobi
+  rotate: false
+  xy: 237, 3
+  size: 92, 84
+  orig: 92, 84
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: false
+  xy: 140, 6
+  size: 38, 28
+  orig: 38, 28
+  offset: 0, 0
+  index: -1
+左腿
+  rotate: false
+  xy: 140, 36
+  size: 44, 128
+  orig: 44, 128
+  offset: 0, 0
+  index: -1

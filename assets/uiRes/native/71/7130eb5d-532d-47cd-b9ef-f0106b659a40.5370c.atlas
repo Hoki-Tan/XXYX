@@ -1,0 +1,34 @@
+
+1.png
+size: 663,723
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 12, 388
+  size: 607, 325
+  orig: 607, 325
+  offset: 0, 0
+  index: -1
+fuerdai1
+  rotate: true
+  xy: 12, 181
+  size: 197, 518
+  orig: 197, 518
+  offset: 0, 0
+  index: -1
+meinv2
+  rotate: true
+  xy: 12, 10
+  size: 161, 512
+  orig: 161, 513
+  offset: 0, 0
+  index: -1
+nanhai2
+  rotate: false
+  xy: 542, 72
+  size: 109, 306
+  orig: 109, 306
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,41 @@
+
+3.png
+size: 1080,344
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+3
+  rotate: false
+  xy: 12, 10
+  size: 618, 324
+  orig: 618, 324
+  offset: 0, 0
+  index: -1
+nvhai2
+  rotate: false
+  xy: 944, 122
+  size: 124, 212
+  orig: 124, 212
+  offset: 0, 0
+  index: -1
+sangshi2-1
+  rotate: true
+  xy: 783, 15
+  size: 97, 229
+  orig: 97, 229
+  offset: 0, 0
+  index: -1
+sangshi4
+  rotate: false
+  xy: 642, 48
+  size: 129, 286
+  orig: 129, 286
+  offset: 0, 0
+  index: -1
+sangshi6
+  rotate: false
+  xy: 783, 130
+  size: 149, 204
+  orig: 149, 204
+  offset: 0, 0
+  index: -1

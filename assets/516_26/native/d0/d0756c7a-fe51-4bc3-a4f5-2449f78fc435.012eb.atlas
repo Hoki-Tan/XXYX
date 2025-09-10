@@ -1,0 +1,69 @@
+
+YANWU.png
+size: 695,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1 (10)
+  rotate: true
+  xy: 632, 34
+  size: 36, 51
+  orig: 85, 85
+  offset: 44, 25
+  index: -1
+1 (2)
+  rotate: false
+  xy: 573, 22
+  size: 47, 48
+  orig: 85, 85
+  offset: 20, 14
+  index: -1
+1 (3)
+  rotate: false
+  xy: 437, 15
+  size: 61, 55
+  orig: 86, 85
+  offset: 15, 11
+  index: -1
+1 (4)
+  rotate: false
+  xy: 358, 11
+  size: 67, 59
+  orig: 85, 85
+  offset: 11, 11
+  index: -1
+1 (5)
+  rotate: false
+  xy: 274, 10
+  size: 72, 60
+  orig: 85, 86
+  offset: 8, 13
+  index: -1
+1 (6)
+  rotate: false
+  xy: 101, 11
+  size: 75, 59
+  orig: 86, 86
+  offset: 6, 15
+  index: -1
+1 (7)
+  rotate: false
+  xy: 12, 11
+  size: 77, 59
+  orig: 85, 86
+  offset: 3, 17
+  index: -1
+1 (8)
+  rotate: false
+  xy: 188, 11
+  size: 74, 59
+  orig: 85, 85
+  offset: 5, 18
+  index: -1
+1 (9)
+  rotate: false
+  xy: 510, 16
+  size: 51, 54
+  orig: 86, 85
+  offset: 29, 24
+  index: -1

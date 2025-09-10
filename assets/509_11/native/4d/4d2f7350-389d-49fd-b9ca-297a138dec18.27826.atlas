@@ -1,0 +1,62 @@
+
+qingwa.png
+size: 484,115
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shenti
+  rotate: true
+  xy: 2, 2
+  size: 111, 157
+  orig: 112, 157
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 313, 44
+  size: 83, 69
+  orig: 85, 71
+  offset: 1, 1
+  index: -1
+yshou
+  rotate: false
+  xy: 398, 49
+  size: 41, 64
+  orig: 41, 65
+  offset: 0, 0
+  index: -1
+yshou1
+  rotate: true
+  xy: 307, 3
+  size: 39, 65
+  orig: 39, 65
+  offset: 0, 0
+  index: -1
+ytui
+  rotate: true
+  xy: 161, 5
+  size: 50, 144
+  orig: 50, 144
+  offset: 0, 0
+  index: -1
+zshou
+  rotate: false
+  xy: 441, 49
+  size: 41, 64
+  orig: 41, 65
+  offset: 0, 0
+  index: -1
+zshou1
+  rotate: true
+  xy: 398, 8
+  size: 39, 65
+  orig: 39, 65
+  offset: 0, 0
+  index: -1
+ztui
+  rotate: true
+  xy: 161, 57
+  size: 56, 150
+  orig: 56, 150
+  offset: 0, 0
+  index: -1

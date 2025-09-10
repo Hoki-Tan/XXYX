@@ -1,0 +1,55 @@
+
+xinniang.png
+size: 131,459
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+erduo
+  rotate: false
+  xy: 2, 54
+  size: 67, 33
+  orig: 68, 36
+  offset: 0, 2
+  index: -1
+maozhang
+  rotate: true
+  xy: 71, 37
+  size: 27, 53
+  orig: 28, 54
+  offset: 0, 0
+  index: -1
+qin
+  rotate: true
+  xy: 73, 66
+  size: 54, 56
+  orig: 54, 56
+  offset: 0, 0
+  index: -1
+shoushihe
+  rotate: false
+  xy: 70, 2
+  size: 48, 33
+  orig: 48, 33
+  offset: 0, 0
+  index: -1
+xinniang
+  rotate: false
+  xy: 2, 122
+  size: 127, 335
+  orig: 127, 335
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: false
+  xy: 2, 11
+  size: 66, 41
+  orig: 66, 42
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: true
+  xy: 2, 89
+  size: 31, 69
+  orig: 31, 69
+  offset: 0, 0
+  index: -1

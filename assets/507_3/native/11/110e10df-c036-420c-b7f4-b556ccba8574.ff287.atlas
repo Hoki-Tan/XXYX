@@ -1,0 +1,167 @@
+
+nvren.png
+size: 1030,305
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lian1
+  rotate: true
+  xy: 533, 2
+  size: 57, 70
+  orig: 60, 72
+  offset: 2, 1
+  index: -1
+lian2
+  rotate: true
+  xy: 595, 137
+  size: 57, 70
+  orig: 59, 72
+  offset: 1, 1
+  index: -1
+qunzi
+  rotate: true
+  xy: 2, 131
+  size: 172, 145
+  orig: 172, 145
+  offset: 0, 0
+  index: -1
+shen1
+  rotate: true
+  xy: 119, 14
+  size: 115, 146
+  orig: 115, 146
+  offset: 0, 0
+  index: -1
+shen2
+  rotate: false
+  xy: 235, 157
+  size: 115, 146
+  orig: 115, 146
+  offset: 0, 0
+  index: -1
+shen3
+  rotate: false
+  xy: 320, 9
+  size: 115, 146
+  orig: 115, 146
+  offset: 0, 0
+  index: -1
+shen4
+  rotate: false
+  xy: 352, 157
+  size: 115, 146
+  orig: 115, 146
+  offset: 0, 0
+  index: -1
+shou1-1
+  rotate: false
+  xy: 149, 146
+  size: 41, 157
+  orig: 41, 157
+  offset: 0, 0
+  index: -1
+shou1-2
+  rotate: false
+  xy: 533, 61
+  size: 29, 111
+  orig: 31, 113
+  offset: 1, 1
+  index: -1
+shou1-3
+  rotate: true
+  xy: 437, 26
+  size: 129, 94
+  orig: 129, 94
+  offset: 0, 0
+  index: -1
+shou1-4
+  rotate: true
+  xy: 595, 70
+  size: 65, 59
+  orig: 67, 61
+  offset: 1, 1
+  index: -1
+shou2-1
+  rotate: false
+  xy: 192, 146
+  size: 41, 157
+  orig: 41, 157
+  offset: 0, 0
+  index: -1
+shou2-2
+  rotate: false
+  xy: 564, 61
+  size: 29, 111
+  orig: 31, 113
+  offset: 1, 1
+  index: -1
+shou2-3
+  rotate: true
+  xy: 469, 174
+  size: 129, 94
+  orig: 129, 94
+  offset: 0, 0
+  index: -1
+shou2-4
+  rotate: true
+  xy: 605, 3
+  size: 65, 59
+  orig: 67, 61
+  offset: 1, 1
+  index: -1
+tou
+  rotate: false
+  xy: 565, 196
+  size: 101, 107
+  orig: 103, 107
+  offset: 0, 0
+  index: -1
+toufa1
+  rotate: false
+  xy: 2, 3
+  size: 115, 126
+  orig: 115, 127
+  offset: 0, 0
+  index: -1
+toufa2
+  rotate: true
+  xy: 235, 131
+  size: 24, 83
+  orig: 24, 83
+  offset: 0, 0
+  index: -1
+toufa3
+  rotate: false
+  xy: 267, 66
+  size: 35, 63
+  orig: 35, 65
+  offset: 0, 2
+  index: -1
+tui1
+  rotate: true
+  xy: 668, 250
+  size: 53, 360
+  orig: 53, 360
+  offset: 0, 0
+  index: -1
+tui2
+  rotate: true
+  xy: 668, 195
+  size: 53, 360
+  orig: 53, 360
+  offset: 0, 0
+  index: -1
+tui3
+  rotate: true
+  xy: 667, 102
+  size: 91, 353
+  orig: 91, 353
+  offset: 0, 0
+  index: -1
+tui4
+  rotate: true
+  xy: 666, 9
+  size: 91, 353
+  orig: 91, 353
+  offset: 0, 0
+  index: -1

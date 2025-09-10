@@ -1,0 +1,69 @@
+
+long.png
+size: 622,160
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huo
+  rotate: false
+  xy: 523, 52
+  size: 87, 27
+  orig: 88, 29
+  offset: 0, 1
+  index: -1
+shen
+  rotate: false
+  xy: 12, 13
+  size: 159, 137
+  orig: 159, 137
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 501, 89
+  size: 61, 49
+  orig: 63, 51
+  offset: 1, 1
+  index: -1
+youbi
+  rotate: true
+  xy: 523, 15
+  size: 27, 65
+  orig: 27, 65
+  offset: 0, 0
+  index: -1
+youchi
+  rotate: false
+  xy: 343, 10
+  size: 80, 140
+  orig: 80, 140
+  offset: 0, 0
+  index: -1
+youtui
+  rotate: true
+  xy: 435, 16
+  size: 50, 76
+  orig: 50, 76
+  offset: 0, 0
+  index: -1
+zuobi
+  rotate: false
+  xy: 562, 89
+  size: 21, 61
+  orig: 21, 61
+  offset: 0, 0
+  index: -1
+zuochi
+  rotate: true
+  xy: 183, 10
+  size: 140, 148
+  orig: 140, 148
+  offset: 0, 0
+  index: -1
+zuotui
+  rotate: false
+  xy: 435, 76
+  size: 54, 74
+  orig: 54, 74
+  offset: 0, 0
+  index: -1

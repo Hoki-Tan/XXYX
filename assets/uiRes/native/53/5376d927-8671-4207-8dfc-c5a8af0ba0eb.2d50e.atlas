@@ -1,0 +1,76 @@
+
+6.png
+size: 1425,350
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+6
+  rotate: false
+  xy: 12, 16
+  size: 618, 324
+  orig: 618, 324
+  offset: 0, 0
+  index: -1
+nvren
+  rotate: true
+  xy: 642, 178
+  size: 162, 336
+  orig: 162, 336
+  offset: 0, 0
+  index: -1
+paojiao
+  rotate: false
+  xy: 1288, 11
+  size: 77, 69
+  orig: 77, 69
+  offset: 0, 0
+  index: -1
+paojiao-ren1
+  rotate: true
+  xy: 1208, 220
+  size: 120, 205
+  orig: 120, 205
+  offset: 0, 0
+  index: -1
+pen
+  rotate: false
+  xy: 642, 21
+  size: 190, 147
+  orig: 190, 147
+  offset: 0, 0
+  index: -1
+pen-ren-1
+  rotate: true
+  xy: 1208, 90
+  size: 120, 201
+  orig: 120, 201
+  offset: 0, 0
+  index: -1
+pen-ren-2
+  rotate: true
+  xy: 935, 30
+  size: 129, 194
+  orig: 129, 194
+  offset: 0, 0
+  index: -1
+pen-shui2
+  rotate: true
+  xy: 844, 21
+  size: 147, 79
+  orig: 147, 79
+  offset: 0, 0
+  index: -1
+pen-shui3
+  rotate: false
+  xy: 1141, 10
+  size: 135, 70
+  orig: 135, 70
+  offset: 0, 0
+  index: -1
+yizi
+  rotate: true
+  xy: 990, 169
+  size: 171, 206
+  orig: 171, 206
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,90 @@
+
+xiaonvhai.png
+size: 397,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shen
+  rotate: false
+  xy: 226, 57
+  size: 71, 83
+  orig: 72, 83
+  offset: 1, 0
+  index: -1
+shou1-1
+  rotate: false
+  xy: 346, 29
+  size: 32, 52
+  orig: 35, 54
+  offset: 2, 1
+  index: -1
+shou1-2
+  rotate: true
+  xy: 135, 3
+  size: 38, 60
+  orig: 40, 62
+  offset: 1, 1
+  index: -1
+shou2
+  rotate: false
+  xy: 280, 3
+  size: 41, 52
+  orig: 43, 54
+  offset: 1, 1
+  index: -1
+tou
+  rotate: true
+  xy: 2, 3
+  size: 137, 131
+  orig: 139, 133
+  offset: 1, 1
+  index: -1
+tui1-1
+  rotate: true
+  xy: 197, 4
+  size: 37, 81
+  orig: 37, 81
+  offset: 0, 0
+  index: -1
+tui1-2
+  rotate: false
+  xy: 338, 83
+  size: 25, 57
+  orig: 25, 57
+  offset: 0, 0
+  index: -1
+tui2-1
+  rotate: false
+  xy: 299, 63
+  size: 37, 77
+  orig: 37, 77
+  offset: 0, 0
+  index: -1
+tui2-2
+  rotate: false
+  xy: 323, 2
+  size: 21, 59
+  orig: 21, 60
+  offset: 0, 1
+  index: -1
+tun
+  rotate: false
+  xy: 135, 43
+  size: 89, 97
+  orig: 89, 97
+  offset: 0, 0
+  index: -1
+xie1
+  rotate: false
+  xy: 346, 2
+  size: 37, 25
+  orig: 39, 27
+  offset: 1, 1
+  index: -1
+xie2
+  rotate: true
+  xy: 365, 104
+  size: 36, 30
+  orig: 38, 32
+  offset: 1, 1
+  index: -1

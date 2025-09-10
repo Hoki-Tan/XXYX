@@ -1,0 +1,55 @@
+
+baozha.png
+size: 548,162
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao0001
+  rotate: false
+  xy: 450, 10
+  size: 78, 63
+  orig: 116, 98
+  offset: 18, 17
+  index: -1
+bao0002
+  rotate: false
+  xy: 450, 83
+  size: 86, 69
+  orig: 116, 98
+  offset: 16, 18
+  index: -1
+bao0003
+  rotate: true
+  xy: 363, 57
+  size: 95, 75
+  orig: 116, 98
+  offset: 11, 13
+  index: -1
+bao0004
+  rotate: true
+  xy: 163, 42
+  size: 110, 85
+  orig: 116, 98
+  offset: 3, 10
+  index: -1
+bao0005
+  rotate: true
+  xy: 260, 43
+  size: 109, 91
+  orig: 116, 98
+  offset: 5, 7
+  index: -1
+guang
+  rotate: false
+  xy: 12, 13
+  size: 139, 139
+  orig: 151, 151
+  offset: 6, 6
+  index: -1
+heng
+  rotate: false
+  xy: 163, 19
+  size: 200, 13
+  orig: 202, 15
+  offset: 1, 1
+  index: -1

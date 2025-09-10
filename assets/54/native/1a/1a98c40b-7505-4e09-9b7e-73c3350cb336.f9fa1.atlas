@@ -1,0 +1,13 @@
+
+zhenzi.png
+size: 117,129
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baoan2
+  rotate: false
+  xy: 2, 2
+  size: 113, 125
+  orig: 113, 126
+  offset: 0, 0
+  index: -1

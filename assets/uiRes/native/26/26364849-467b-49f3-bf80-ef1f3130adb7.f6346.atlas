@@ -1,0 +1,27 @@
+
+4.png
+size: 349,999
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4
+  rotate: true
+  xy: 12, 10
+  size: 607, 325
+  orig: 607, 325
+  offset: 0, 0
+  index: -1
+meimo
+  rotate: true
+  xy: 12, 627
+  size: 279, 289
+  orig: 279, 289
+  offset: 0, 0
+  index: -1
+nanren
+  rotate: true
+  xy: 12, 916
+  size: 73, 196
+  orig: 73, 196
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,97 @@
+
+zhujue.png
+size: 329,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shen
+  rotate: false
+  xy: 115, 39
+  size: 68, 111
+  orig: 68, 112
+  offset: 0, 1
+  index: -1
+shou1-1
+  rotate: true
+  xy: 206, 2
+  size: 37, 61
+  orig: 37, 61
+  offset: 0, 0
+  index: -1
+shou1-2
+  rotate: true
+  xy: 185, 41
+  size: 41, 65
+  orig: 43, 67
+  offset: 1, 1
+  index: -1
+shou2
+  rotate: false
+  xy: 275, 95
+  size: 48, 55
+  orig: 50, 57
+  offset: 1, 1
+  index: -1
+shou2-2
+  rotate: true
+  xy: 252, 49
+  size: 37, 60
+  orig: 37, 60
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 2, 37
+  size: 113, 111
+  orig: 115, 113
+  offset: 1, 1
+  index: -1
+tui1-1
+  rotate: true
+  xy: 2, 4
+  size: 31, 58
+  orig: 32, 58
+  offset: 1, 0
+  index: -1
+tui1-2
+  rotate: true
+  xy: 62, 7
+  size: 28, 61
+  orig: 29, 61
+  offset: 0, 0
+  index: -1
+tui2-1
+  rotate: false
+  xy: 185, 84
+  size: 43, 66
+  orig: 44, 66
+  offset: 0, 0
+  index: -1
+tui2-2
+  rotate: true
+  xy: 269, 11
+  size: 36, 58
+  orig: 37, 58
+  offset: 1, 0
+  index: -1
+tun
+  rotate: true
+  xy: 230, 88
+  size: 62, 43
+  orig: 62, 43
+  offset: 0, 0
+  index: -1
+xie1
+  rotate: false
+  xy: 163, 10
+  size: 41, 27
+  orig: 43, 29
+  offset: 1, 1
+  index: -1
+xie2
+  rotate: false
+  xy: 125, 2
+  size: 36, 35
+  orig: 38, 37
+  offset: 1, 1
+  index: -1
